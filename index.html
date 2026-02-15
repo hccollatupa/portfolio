@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <title>Portafolio de Desarrollo Front-End | Tu Nombre</title>
+  <meta name="description" content="Portafolio personal de desarrollo front-end. Proyectos, habilidades y contacto." />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- Header / Navegación -->
+  <header>
+    <!-- Botón menú hamburguesa -->
+    <button class="menu-toggle" aria-label="Abrir menú">
+      ☰
+    </button>
+
+    <nav class="nav-menu" role="navigation" aria-label="Menú principal">
+      <ul>
+        <li><a href="#about">Acerca de mí</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Acerca de mí -->
+    <section id="about">
+      <h2>Acerca de mí</h2>
+      <p>
+        Soy un desarrollador front-end apasionado por crear interfaces web accesibles,
+        eficientes y centradas en el usuario. Me especializo en HTML, CSS y JavaScript,
+        utilizando buenas prácticas y estándares modernos.
+      </p>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projects">
+      <h2>Proyectos</h2>
+
+      <!-- Proyecto HTML -->
+      <article data-category="html">
+        <h3>Proyecto 1</h3>
+        <figure>
+          <img
+            src="html.png"
+            alt="Captura del proyecto 1 mostrando una aplicación web"
+            width="300"
+            height="200"
+          />
+          <figcaption>
+            Aplicación web de ejemplo desarrollada con HTML y CSS.
+          </figcaption>
+        </figure>
+        <p>
+          Proyecto enfocado en el diseño responsivo y la accesibilidad web.
+        </p>
+      </article>
+
+      <!-- Proyecto JavaScript -->
+      <article data-category="javascript">
+        <h3>Proyecto 2</h3>
+        <figure>
+          <img
+            src="js.png"
+            alt="Vista principal del proyecto 2 con interfaz moderna"
+            width="300"
+            height="200"
+          />
+          <figcaption>
+            Sitio web interactivo utilizando JavaScript.
+          </figcaption>
+        </figure>
+        <p>
+          Implementación de interactividad y buenas prácticas de SEO.
+        </p>
+      </article>
+
+    </section>
+
+    <!-- Habilidades -->
+    <section id="skills">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>HTML5 semántico</li>
+        <li>CSS3 y diseño responsivo</li>
+        <li>JavaScript básico</li>
+        <li>Accesibilidad web (WCAG)</li>
+        <li>Buenas prácticas de SEO</li>
+        <li>Uso de herramientas de IA como Copilot</li>
+      </ul>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact">
+      <h2>Contacto</h2>
+
+      <form action="#" method="post">
+        <div>
+          <label for="name">Nombre</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="email">Correo electrónico</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+          />
+        </div>
+
+        <div>
+          <label for="message">Mensaje</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit">Enviar mensaje</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Tu Nombre. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
